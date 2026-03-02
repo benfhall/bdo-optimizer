@@ -1,0 +1,26 @@
+﻿@bdo-optimizer_HostAddress = https://localhost:7199
+
+###
+
+POST https://localhost:7199/skills
+Content-Type: application/json
+
+{
+  "name": "Flow: Gold Continuum",
+  "downAttack": true,
+  "Modifiers": [5223, 5223, 14096],
+  "NumHits": [2, 2, 2],
+  "CriticalRate": [0.0, 0.0, 1.0],
+  "PlayerCriticalRate": [0.0, 0.0, 1.0],
+  "PlayerReduction": [0.4039, 0.4039, 0.313]
+}
+
+###
+
+GET https://localhost:7199/skills/1
+
+###
+
+GET https://localhost:7199/skills/getDmg/1
+
+###
